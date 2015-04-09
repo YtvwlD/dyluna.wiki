@@ -8,5 +8,5 @@ Otherwise, it uses:
 And you need to submodulise the git submodules.
 
 	git submodule init
-	git submodule --depth=1 update
+	git submodule update --depth=1
 
